@@ -4,7 +4,7 @@ I'm Tomas!
 
 I'm a junior software developer from Argentina 🇦🇷
 
-🔭 I’m currently working on [Shellings](https://github.com/aliteral/shellings), a simple console shell written in C.
+🔭 You'll find me currently working on [Shellings](https://github.com/aliteral/shellings), a simple console shell written in C.
 
 ---
 
