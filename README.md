@@ -4,7 +4,7 @@ I'm Tomas!
 
 I'm a junior software developer from Argentina 🇦🇷
 
-🔭 I’m currently working on [Shellings](https://github.com/aliteral/shellings)
+🔭 I’m currently working on [Shellings](https://github.com/aliteral/shellings), a simple console shell written in C.
 
 ---
 
@@ -16,7 +16,7 @@ I'm a junior software developer from Argentina 🇦🇷
 - Aside from coding languages, I'm a native Spanish speaker and have advanced fluency in English. 
 
 #### Other interests:
-🎸 I've been playing music for more than 12 years,primarily electric bass in bands.
+🎸 I've been playing music for more than 12 years, primarily electric bass in bands.  
 🥋 I currently hold a blue belt in ITF-style Taekwondo.
 
  
